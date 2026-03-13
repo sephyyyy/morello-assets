@@ -454,7 +454,7 @@
     .hero-title {
       font-family: var(--font-display);
       font-weight: 800;
-      font-size: clamp(36px, 5.5vw, 64px);
+      font-size: clamp(42px, 7vw, 84px);
       line-height: 1.08;
       color: var(--white);
       letter-spacing: -0.03em;
